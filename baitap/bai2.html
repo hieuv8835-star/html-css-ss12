@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .hh{
+    display: flex;
+    gap: 50px;
+
+}
+.m{
+    width: 440px;
+    height: 437px;
+}
+
+/* CARD */
+.hh > div {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* KHỐI MÀU (ảnh giả) */
+.v{
+    width: 100%;              /* ⭐ quan trọng */
+    height: 200px;
+    background-color: violet;
+    position: relative;
+}
+
+/* TAG */
+.tag{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* NỘI DUNG */
+.content{
+    padding: 15px;
+}
+.c{
+    display: flex;
+    justify-content: space-between;
+}
+.a{
+    display: flex;
+    justify-content: space-between
+
+
+}
+
+    </style>
+</head>
+
+
+<body>
+    
+    <div class="hh">
+    <div class="m">
+        <div class="v">
+            <span class="tag">Bán chạy</span>
+        </div>
+        <div class="content">
+            <div class="c"><p>Lập trình</p>
+            <p>4.9</p></div>
+            <h2>Lập trình web full stack</h2>
+            <p>Học lập trình web từ cơ bản tới nâng cao</p>
+            <div class="a"><p>40 giây</p>
+            <p>12K+ Học viên</p></div>
+            <hr>
+        </div>
+        <hr>
+    </div>
+
+    <div class="m">
+        <div class="v">
+            <span class="tag">Mới</span>
+        </div>
+        <div class="content">
+            <div class="c"><p>Thiết kế</p>
+            <p>4.9</p></div>
+            <h2>Design Mastery</h2>
+            <p>Thiết kế giao diện và trải nghiệm chuyên nghiệp</p>
+            <div class="a">
+                <p>35 giờ</p>
+                <p>8k+ Học viên</p>
+            </div>
+            <hr>
+        </div>
+    </div>
+
+    <div class="m">
+        <div class="v">
+            <span class="tag">Hot</span>
+        </div>
+        <div class="content">
+            <div class="c"><p>Marketing</p>
+            <p>4.9</p></div>
+            <h2>Digital Marketing Pro</h2>
+            <p>Chiến lược marketing kỹ thuật từ cơ bản tới nâng cao</p>
+            <div class="a">
+            <p>30 giờ</p>
+            <p>15k+ Học viên</p>
+            </div>
+            <hr>
+
+        </div>
+    </div>
+</div>
+
+</body>
+
+</html>
